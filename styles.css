@@ -1,0 +1,193 @@
+*{
+    margin:0;
+    padding: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: #070707;
+}
+body{
+    box-sizing: border-box;
+    height: 100%;
+    width: 100%;
+}
+span {
+    color: #bababa;
+}
+.left{
+    width: 40%;
+    height: 100%;
+    grid-area: left;
+    place-self:center;
+}
+.left p{
+    background-image: url("/assets/img/Left\ 2.png");
+    background-color: #5c5c5c;
+   width: 30px;
+    height: 30px;
+background-size: cover;
+    background-position: center;
+    border-radius: 50px;
+}
+.title{
+    display: grid;
+    justify-content: center;
+margin-top: 30px;
+color: #DDDD;
+grid-template-columns: 80px 180px 50px;
+grid-template-areas:"left title  blank2"
+}
+.title-container{
+    grid-area: title;
+}
+.music-cards--container{
+    display: flex;
+    height: 250px;
+    width: 100%;
+    margin-top: 180px;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.card-music1{
+    width: 300px;
+    height: 300px;
+    align-self: center;
+
+
+}
+.card-music1 span{
+    display: flex;
+    height: 300px;
+    width: 300px;
+    background-image: url("/assets/img/portada.png");
+    background-size: cover;
+    background-position: center;
+ border-radius: 26px;
+}
+.song-name-container{
+    width: 100%;
+    height: 180px;
+    margin-top: 80px;
+    color: #ddd;
+    display: grid;
+}
+.song-name{
+    font-size: 20px;
+    padding-left: 8px;
+    line-height: 20px;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+.author-name{
+    color:#bababa;
+    font-size: 16px;
+    font-weight: 400;
+    padding-left: 8px;
+    line-height: 20px;
+    letter-spacing: 1px;
+    margin-top: 15px ;
+    margin-bottom: 15px;
+}
+.progress-container {
+    width: 100%;
+    padding: 20px 0;
+}
+
+.progress-bar {
+    position: relative;
+    width: 80%;
+    height: 4px;
+    background-color: #4d4d4d; /* Gris oscuro como Spotify */
+    border-radius: 4px;
+    cursor: pointer;
+    margin: 0 auto;
+    transition: background-color .2s;
+}
+
+.progress-bar:hover {
+    background-color: #5c5c5c;
+}
+
+.progress-fill {
+    width: 30%; /* Progreso */
+    height: 100%;
+    background-color: #1db954; /* Verde Spotify */
+    border-radius: 4px;
+    transition: width .2s;
+}
+
+.progress-handle {
+    position: absolute;
+    top: 50%;
+    left: 30%; /* Igual al width del fill */
+    transform: translate(-50%, -50%);
+    
+    width: 12px;
+    height: 12px;
+    background-color: #fff;
+    border-radius: 50%;
+    
+    opacity: 0;
+    transition: opacity .2s, transform .2s;
+}
+
+.progress-bar:hover .progress-handle {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.1);
+}
+.icons-container{
+    width: 100%;
+    height: 800px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    place-items: center;
+}
+
+.dislike-icon {
+    display: flex;
+    background-image: url("/assets/img/Repeate\ 3.png");
+    width: 30px;
+    height: 30px;
+background-size: cover;
+    background-position: center;
+}
+.like-icon{
+    display: flex;
+    background-image: url("/assets/img/Shuffle\ 2.png");
+    width: 30px;
+    height: 30px;
+    background-size: cover;
+    background-position: center;
+}
+.play-icon{
+    display: flex;
+    background-color:#1db954 ;
+    width: 60px;
+    height: 60px;
+    border-radius: 50px;
+    align-items: center;
+}
+.play-icon p{
+
+margin: 0 auto;
+background-color: #1db954;
+font-weight: bold;
+color: white;
+margin-bottom: 5px;
+font-size: 30px;
+}
+.previous-icon{
+    display: flex;
+    background-image: url("/assets/img/Previous.png");
+    width: 30px;
+    height: 30px;
+    background-size: cover;
+    background-position: center;
+}
+.next-icon{
+    display: flex;
+    background-image: url("/assets/img/Next.png");
+    width: 30px;
+    height: 30px;
+    background-position: center;
+    background-size: cover;
+}
